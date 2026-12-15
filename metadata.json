@@ -1,0 +1,8 @@
+{
+  "name": "আরণ্যক — কিউরেটেড লাইফস্টাইল ও কারুশিল্প",
+  "description": "আধুনিক হোম ডেকোর, হ্যান্ডলুম পোশাক, বোটানিক্যাল সুগন্ধি এবং লেদার অ্যাক্সেসরিজের পূর্ণাঙ্গ বাংলা ই-কমার্স স্টোর।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
